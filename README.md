@@ -16,7 +16,8 @@
   <a href="mailto:01mdashiqurrahman@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
----## About
+---
+## About
 
 - 🎓 CSE student at University of Asia Pacific (UAP)
 - 💻 Using and learning C, C++, Java and SQL
@@ -38,7 +39,8 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,java,mysql,idea,github&perline=6"/>
 </p>
 
----## Featured Projects
+---
+## Featured Projects
 
 | Project | Stack | Highlights |
 |---|---|---|
