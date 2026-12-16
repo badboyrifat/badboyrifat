@@ -33,11 +33,12 @@
 | | |
 |---|---|
 | **Languages** | C, C++, Java, SQL |
+| **Web** | HTML, CSS, JavaScript |
 | **Databases** | MySQL, SQL Server |
-| **Tools** | Code::Blocks, IntelliJ IDEA, MySQL Workbench, SQL Server Management Studio, GitHub |
+| **Tools** | Code::Blocks, IntelliJ IDEA, MySQL Workbench, SQL Server Management Studio, GitHub VS Code, |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,mysql,idea,github&perline=6"/>
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,mysql,html,css,js,idea,vscode,github&perline=10"/>
 </p>
 
 ---
